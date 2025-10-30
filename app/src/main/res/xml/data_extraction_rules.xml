@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  StepDown does not allow backup due to privacy requirements.
+  See ADR-006 for rationale.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Disable cloud backup -->
+        <exclude domain="root" />
+        <exclude domain="database" />
+        <exclude domain="sharedpref" />
+        <exclude domain="file" />
+    </cloud-backup>
+
+    <device-transfer>
+        <!-- Disable device transfer -->
+        <exclude domain="root" />
+        <exclude domain="database" />
+        <exclude domain="sharedpref" />
+        <exclude domain="file" />
+    </device-transfer>
+</data-extraction-rules>
